@@ -1,14 +1,32 @@
 # Karlsson's Redshift Periodicity as an Efimov Spectrum: A Zero-Parameter Prediction from Vacuum Mode Structure in Isothermal Halos
 
-**Keith (2026)**
+**Authors:** Keith Brodie (2026), with AI assistance (Claude/Anthropic, Grok/xAI, Gemini 4 Neon/Google)  
+DOI: [10.5281/zenodo.18664930](https://doi.org/10.5281/zenodo.18664930)  
+**Version 4 — 2026-12-01 (Retirement / Withdrawal Notice)**
+
+---
+
+## Author's Status & Retirement Notice (December 2026 — v4)
+
+> **Status: Retired / Withdrawn. Preserved as historical record.**
+>
+> Subsequent auditing of this February 2026 preprint established that its observational premise, boundary assumption, and statistical validation do not hold. This paper is retired. Rather than silently delete the record, Sections 1–6 are preserved verbatim below from v3 (2026-02-25) for transparency, with the reasons for retirement documented upfront:
+>
+> 1. **No underlying observational periodicity (paper is moot):** Uniformly selected modern quasar surveys—specifically Tang & Zhang (2005, *ApJ* 633, 41; >46,000 SDSS and 2dF quasars and QSO–galaxy pairs) and Hawkins, Maddox & Merrifield (2002, *MNRAS* 336, L13; 1,647 2dF QSO–galaxy pairs)—find **no evidence** for Karlsson's Δlog₁₀(1+z) = 0.089 periodicity once survey selection effects are accounted for. The paper's own raw Arp-pair test (Section 4.3) likewise returned a null result (p ≈ 0.37). Because the claimed periodicity does not exist in unbiased data, the paper is moot.
+> 2. **No definitive spacetime boundary at a galaxy halo:** Weak gravitational lensing out to ~1 Mpc (e.g., Mistele et al. 2024), satellite kinematics, and background quasar sightlines show that galaxy halos have smooth, weak gravitational potentials (2GM/rc² ~ 5 × 10⁻⁷). A galaxy halo is not a sharp codimension-2 spacetime boundary or causal horizon of the type required by Donnelly & Freidel (2016).
+> 3. **Invalid (circular) Monte Carlo validation (`reproduce.py`):** The claimed p < 0.00002 significance tested g = 24π² (Δ = 0.0887) against 8 "observed peak positions" that are themselves the rounded output of Karlsson's evenly spaced formula (10^(0.089n − 0.0632) − 1), rather than raw observational data.
 
 ---
 
 ## Abstract
 
-For over fifty years, the Karlsson periodicity — a log-periodic spacing of Δlog₁₀(1+z) = 0.089 in quasar redshifts associated with parent galaxies — has lacked a first-principles derivation. We show that this spacing follows from a straightforward calculation combining three established results: (i) the Efimov effect in the attractive 1/r² potential created by isothermal galaxy halos, (ii) the 6 independent gravitational degrees of freedom at any boundary surface (Donnelly & Freidel 2016), and (iii) the standard (2π)² phase-space density per degree of freedom on a 2D surface. The effective Efimov coupling is g = 6 × (2π)² = 24π², giving log₁₀(α) = 0.08870, which matches the observed 0.089 ± 0.005 at 0.1σ with zero free parameters. Monte Carlo testing against 8 consensus peak positions yields p < 0.00002. No new physics is required — only the application of known boundary mode-counting to an observed astrophysical potential.
+**[v4 Retirement Notice — December 2026: This preprint is retired. Uniformly selected modern surveys (Tang & Zhang 2005, *ApJ* 633, 41; Hawkins, Maddox & Merrifield 2002, *MNRAS* 336, L13) find no Karlsson redshift periodicity in either field quasars or QSO–galaxy pairs once selection effects are modeled—making the paper's premise moot. In addition, galaxy halos do not constitute sharp spacetime boundaries (2GM/rc² ~ 5 × 10⁻⁷), and the claimed p < 0.00002 Monte Carlo validation in `reproduce.py` was circular (testing Karlsson's evenly spaced formula output against random numbers rather than raw data). The original v3 abstract and text are preserved verbatim below solely as a transparent historical record.]**
+
+*Original v3 Abstract (2026-02-25):* For over fifty years, the Karlsson periodicity — a log-periodic spacing of Δlog₁₀(1+z) = 0.089 in quasar redshifts associated with parent galaxies — has lacked a first-principles derivation. We show that this spacing follows from a straightforward calculation combining three established results: (i) the Efimov effect in the attractive 1/r² potential created by isothermal galaxy halos, (ii) the 6 independent gravitational degrees of freedom at any boundary surface (Donnelly & Freidel 2016), and (iii) the standard (2π)² phase-space density per degree of freedom on a 2D surface. The effective Efimov coupling is g = 6 × (2π)² = 24π², giving log₁₀(α) = 0.08870, which matches the observed 0.089 ± 0.005 at 0.1σ with zero free parameters. Monte Carlo testing against 8 consensus peak positions yields p < 0.00002. No new physics is required — only the application of known boundary mode-counting to an observed astrophysical potential.
 
 ---
+
+> *Historical text preserved verbatim below from v3 (2026-02-25) for transparency.*
 
 ## 1. Introduction
 
